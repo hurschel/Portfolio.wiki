@@ -1,0 +1,1 @@
+Welcome to my portfolio! Here, I'll be posting documents (one each week) detailing, with text and pictures, what I've learned, what I've accomplished, and what I hope to achieve while working in the programming department in the DPEA.
