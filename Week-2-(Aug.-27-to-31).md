@@ -12,4 +12,6 @@ Wednesday: On Wednesday, I put to work the Github and Python concepts that I lea
 
 Thursday: On Thursday, we were introduced to our Raspberry Pi’s, and figured out how to use them. In some downtime brought on by technical difficulties, I was able to practice some of the concepts that I had learned on previous days by messing around with Git Bash. I reviewed many Github and Python skills. We didn’t do much that day, but the plan was for us to clone a repository from Github and begin work on setting up joysticks to play Pong with.
 
+[[images/rpi.jpg]]
+
 Friday: On the last day of the week, the goal for the day was to learn how to set up a joystick to work with the Pong game that we had created. Working with my partner, I started out by finding some pre-existing joystick code that one of the mentors directed us to. I was confused for much of the day, because the majority of the code in this and in the main Python code of the game involved concepts that I didn’t fully understand. I struggled to learn what purpose “__init__” and “self” served, but I understand what they do now. My partner and I were fairly lost for the majority of the time, but I learned several more commands in Git Bash and answered almost as many questions as I asked.
