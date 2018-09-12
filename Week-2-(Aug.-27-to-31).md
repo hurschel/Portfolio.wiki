@@ -1,4 +1,4 @@
-Over the course of this week, I learned the basics of Python, Kivy, and Github by working on several projects and assignments that required me to implement several important concepts. 
+****Over the course of this week, I learned the basics of Python, Kivy, and Github by working on several projects and assignments that required me to implement several important concepts. 
 
 Monday: On the first day of the week, we were split up into our departments, and began learning about Github and how it works. Paul explained to us how Github organizes the code that is uploaded to it, and we began working with Git Bash (seen at right). We learned how to perform several basic operations and I gained a decent general understanding of how we would be using Github throughout the year. I started working on “Gitbasics1” but did not quite complete it.
 
