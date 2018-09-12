@@ -6,7 +6,7 @@ Tuesday: The next day, I continued to work on Pong, doing things that were simil
 
 Wednesday: I spent some of my time on Wednesday learning more from the Pong code, but I quickly transitioned to reading the PEP 8 style guide, along with a few others. I made it about halfway through the guide, and researched any concepts that I didn’t know about along the way, like docstrings and “assert” statements.
 
-[[images/PEP_8.png]]
+[[images/PEP 8.png]]
 
 Thursday: I did the same things on Thursday that I did on Wednesday, and eventually finished reading the guide. I focused primarily on memorizing the naming and spacing conventions, which, according to Paul, were the most important things to know.
 
