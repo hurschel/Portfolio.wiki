@@ -2,7 +2,7 @@ Over the course of this week, I learned the basics of Python, Kivy, and Github b
 
 Monday: On the first day of the week, we were split up into our departments, and began learning about Github and how it works. Paul explained to us how Github organizes the code that is uploaded to it, and we began working with Git Bash (seen at right). We learned how to perform several basic operations and I gained a decent general understanding of how we would be using Github throughout the year. I started working on “Gitbasics1” but did not quite complete it.
 
-[images/Git Bash.png]
+[[images/Git Bash.png]]
 
 Tuesday: On Tuesday, I completed the assignments “Gitbasics1” and “Gitbasics2” on Github. These assignments required me to learn how to clone a repository, create and modify a branch, commit my code, push my code to github, open a pull request, and resolve a merge conflict. I started feeling much more comfortable working with Github. Later that day, I started learning the basics of Python. Some examples of the things that I learned, like how to make for loops, classes, and objects, are shown at right.
 
