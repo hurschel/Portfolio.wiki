@@ -6,6 +6,8 @@ Monday: On the first day of the week, we were split up into our departments, and
 
 Tuesday: On Tuesday, I completed the assignments “Gitbasics1” and “Gitbasics2” on Github. These assignments required me to learn how to clone a repository, create and modify a branch, commit my code, push my code to github, open a pull request, and resolve a merge conflict. I started feeling much more comfortable working with Github. Later that day, I started learning the basics of Python. Some examples of the things that I learned, like how to make for loops, classes, and objects, are shown at right.
 
+[[images/BasicPython.png]]
+
 Wednesday: On Wednesday, I put to work the Github and Python concepts that I learned in the previous days in making Pong. This also introduced me to Kivy, which we used to format the components of the game. 
 
 Thursday: On Thursday, we were introduced to our Raspberry Pi’s, and figured out how to use them. In some downtime brought on by technical difficulties, I was able to practice some of the concepts that I had learned on previous days by messing around with Git Bash. I reviewed many Github and Python skills. We didn’t do much that day, but the plan was for us to clone a repository from Github and begin work on setting up joysticks to play Pong with.
