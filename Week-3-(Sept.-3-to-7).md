@@ -1,8 +1,9 @@
 This week, much of my focus shifted from trying to learn new concepts to trying to implement the concepts that I had already learned into my code. That said, I still learned a lot, and my attempts to use the knowledge that I gained resulted in some valuable learning experiences.
 
-Monday: On Monday, I spent most of my time working more on Pong. I tried changing various features of the code in both the Python file and the Kivy file and researched components of the code that I didn’t understand, such as functions like “super” and various other operations involved in the game’s code.
+Monday: Labor Day 
 
-Tuesday: The next day, I continued to work on Pong, doing things that were similar to what I did on the previous day. 
+Tuesday: On Tuesday, I spent most of my time working more on Pong. I tried changing various features of the code in both the Python file and the Kivy file and researched components of the code that I didn’t understand, such as functions like “super” and various other operations involved in the game’s code.
+
 
 Wednesday: I spent some of my time on Wednesday learning more from the Pong code, but I quickly transitioned to reading the PEP 8 style guide, along with a few others. I made it about halfway through the guide, and researched any concepts that I didn’t know about along the way, like docstrings and “assert” statements.
 
