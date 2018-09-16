@@ -1,6 +1,6 @@
 Monday: On Monday, I spent my time re-formatting code inside of stepper.py in one of the team’s repositories so that it met the guidelines established in the PEP 8 style guide. I think that some of my work may have actually been counter-productive, because at some point later in the week, I heard that some code wasn’t working properly because the variable and function names varied between documents.
 
-[[images/stepper.jpg]]
+[[images/stepper.JPG]]
 
 Tuesday: This was the day that we were assigned to the partners (based on which class periods we would be in Engineering for) that we will be working with on projects in the future. My partner is Sunil Madhow. However, it is my understanding that we will be working with different people over the course of the year. I spent much of Tuesday working with Emmi, Anjali, Molly, and Dylan (?) on setting up the circuitry and software for their perpetual motion machine.
 
