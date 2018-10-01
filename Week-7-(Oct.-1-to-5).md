@@ -1,0 +1,1 @@
+Monday: On Monday, I worked on moving our Raspberry Pi to a different setup, which involved crimping wires and troubleshooting. At one point, we were confused why our display wasn't turning on, but then we discovered that we didn't have our image in the Pi. We spent the rest of the time working with Blake and Alex on the air guitar.
