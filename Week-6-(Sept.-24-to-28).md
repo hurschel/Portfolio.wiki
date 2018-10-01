@@ -1,9 +1,9 @@
-Monday: On Monday, I spent some time working on making the arm more smoothly. Instead of working in main.py, I checked the kivy code and decided to change the `step` property. By decreasing `step` from 1 to 0.001, I allowed the robotic arm to be moved more smoothly and more precisely. I also started working on programming the arm to automatically pick up the ball from one tower and drop it into the other.
+Monday: On Monday, I spent some time working on making the arm more smoothly. Instead of working in main.py, I checked the kivy code and decided to change the `step` property. By decreasing `step` from 1 to 0.001, I allowed the robotic arm to be moved more smoothly and more precisely. I also started working on programming the arm to automatically pick up the ball from one tower and drop it into the other, but wasn't able to get very far in this process. Since the sensors weren't working, we had to hardcode the value of `isBallOnShortTower` to true and the value of `isBallOnTallTower` to false. 
 
-Tuesday:
+Tuesday: We tried to make the arm move from one tower to the other more reliably. This meant slightly changing our values for the positions of each tower, `upperTowerPosition` and `lowerTowerPosition`. We had to do a lot of troubleshooting with our `auto` function. In addition to all this, we added a new function, `reset()`, to reset the arm to its original position, since the "Start" and "Stop" buttons no longer did this.
 
-Wednesday:
+Wednesday: We had a problem with the sequence of events that were involved in automating the arm's movement. When picking the ball up, the arm would not raise until the next function, `setArmPosition(upperTowerPosition)`, was called. Similarly, the arm would not lower until `setArmPosition(lowerTowerPosition)` was called. We were unable to find a solution to this problem, but tried to troubleshoot by having the program print the time at which each function was called. To do this, we imported `time` and used the function `time.time()`. According to the times at which each function was executed, our program should have run properly.
 
-Thursday:
+Thursday: We worked on fixing the problem that we had the previous day, and again were unable to solve it. At one point, we looked into the stepper.py code, where we found that some of the functions involved in moving the arm contained a function, `waitMoveFinish()`, which we thought could have been related to why our program was working so strangely. 
 
-Friday:
+Friday: We stared at the code for a while longer, and I had to leave after first period to go on a field trip for Jazz Band.
