@@ -4,6 +4,8 @@ Tuesday: We tried to make the arm move from one tower to the other more reliably
 
 Wednesday: We had a problem with the sequence of events that were involved in automating the arm's movement. When picking the ball up, the arm would not raise until the next function, `setArmPosition(upperTowerPosition)`, was called. Similarly, the arm would not lower until `setArmPosition(lowerTowerPosition)` was called. We were unable to find a solution to this problem, but tried to troubleshoot by having the program print the time at which each function was called. To do this, we imported `time` and used the function `time.time()`. According to the times at which each function was executed, our program should have run properly.
 
+[[images/mainpyauto.png]]
+
 Thursday: We worked on fixing the problem that we had the previous day, and again were unable to solve it. At one point, we looked into the stepper.py code, where we found that some of the functions involved in moving the arm contained a function, `waitMoveFinish()`, which we thought could have been related to why our program was working so strangely. 
 
 Friday: We stared at the code for a while longer, and I had to leave after first period to go on a field trip for Jazz Band.
