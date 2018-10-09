@@ -9,3 +9,7 @@
 [Week 4](https://github.com/hurschel/Portfolio/wiki/Week-4-(Sept.-10-to-14))
 
 [Week 5](https://github.com/hurschel/Portfolio/wiki/Week-5)
+
+[Week 6](https://github.com/hurschel/Portfolio/wiki/Week-6-(Sept.-24-to-28))
+
+[Week 7](https://github.com/hurschel/Portfolio/wiki/Week-7-(Oct.-1-to-5))
