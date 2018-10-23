@@ -10,6 +10,7 @@ Once I fully understood binary and hexadecimal, I went back to trying to underst
 Wednesday: On Wednesday, I started off by trying to understand I2C on a conceptual level. I think that I gained sufficient knowledge of how it works. 
 
 [[images/i2c-bus.png]]
+
 _A diagram outlining how I2C works._
 
 Sunil and I were assigned to the task of going through example slushengine code to clean and comment it. We did this for a couple of different files.
