@@ -17,4 +17,4 @@ Sunil and I were assigned to the task of going through example slushengine code 
 
 Thursday: Thursday was the last day that we had that was designated for learning what we could from the slushengine code, so I went through different files, trying to understand what each one did. I found, much to my relief, that I was far more capable of understanding the code on Thursday than I had been at the beginning of the week.
 
-Friday: I was absent on Friday, but later learned that I had been assigned to the Kundst Tube project with Sunil.
+Friday: I was absent on Friday, but later learned that I had been assigned to the Kundt's Tube project with Sunil.
