@@ -1,1 +1,1 @@
-asdf
+Monday: On Monday, I worked on a variety of things, one of which was to
