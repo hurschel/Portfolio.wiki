@@ -1,6 +1,6 @@
 Monday: On Monday, Sunil and I started working on the Kundt's Tube project. We started out by searching for an extension cord and an ethernet cable long enough to reach the table on which the tube rests. We then puzzled over the project's hardware for a long time, trying to figure out which cables went to which component of the project: the speaker, the motor that moves the piston, and the motor that controls the seal on the tube. We didn't accomplish much, but got a good feel for the layout of the project and what tasks we would need to complete over the course of the week.
 
-**GET PICTURE OF THE PROJECT**
+[[images/kundtstube.JPG]]
 
 Tuesday: By looking through the project's old Arduino code, we were eventually.able to discover which I2C addresses corresponded to which component. Since some of the wires were labeled, we were able to figure out that the wires labeled 61 and 29 corresponded to the sensors for the piston and seal motors, and that the wires labeled "sealer" and "stepper" corresponded to the seal and piston motors respectively. It took us a while to do this, but we eventually moved on to making the foundation of our new code. Borrowing heavily from the robotic arm code, Sunil and I started by making the kivy file. We initially experimented with a box layout because we thought that it would be the easiest to use for formatting, but we were mistaken, and eventually switched to a float layout, which required us to manually input the position of each element, but gave us far more possibility for customization.
 
