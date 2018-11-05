@@ -1,1 +1,9 @@
 Monday: On Monday, I worked on a variety of things, one of which was to
+
+Tuesday: On Tuesday, Sunil and I started working with the seal. We figured that the proper way to seal the tube was by squeezing the rubber tube with the two acrylic plates so that it would expand to touch the side of the tube. Whenever we tried to move the seal piston, however, it only jittered around and wouldn't actually move very far in the direction we wanted it to. We tried messing around with the value of `seal_pos`, but changing it didn't seem to help. We also measured the length of the tube and found an approximate ratio between the tube's length in inches and the motor steps so that we could measure the length of the tube in inches.
+
+Wednesday: On Wednesday, because we weren't able to make much progress with the seal the previous day, we tried to work with the speaker instead. We didn't know which wires were supposed to go to which sections of the RPi MIB, so we looked at Emmi's and Anjali's project. This gave us a few clues as to what went where, but were still very confused by the end of the period.
+
+Thursday: On Thursday, Mr. Harlow set us up with a schematic diagram of what our circuit was roughly supposed to look like, and we managed to plug in a couple of wires into an SPI port on our MIB. We still didn't know which ports to use, however. We also plugged in some wires into an I2C port, but we still weren't sure whether we had the connections set up properly, because it still didn't work. We also borrowed some code from Anjali and Emmi's project to see if we could use similar code to play a sound from our speaker. We used code from `amp_test.py` and `speaker.py`.
+
+Friday: On Friday, Sunil wasn't in class, 
