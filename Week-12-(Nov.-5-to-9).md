@@ -1,8 +1,10 @@
 Monday: On Monday, we continued to work on the amp. We were able to send data and didn't have any errors, but couldn't get the speaker to actually produce any sound. At one point, we received a schematic and an example of one of our boards' wiring from Molly, but we weren't able to determine exactly which wire went where. We guessed that there are some issues with our I2C connections, but thought that our SPI connections were correct. Unfortunately, we had no way to actually test these theories. Another problem that we encountered was that we needed to input a chip number when creating an `FG()` object, and we had no idea what to use.
 
 [[images/speaker_board.JPG]]
+_an image of the board_
 
 [[images/speaker_schematic.JPG]]
+_a schematic detailing the board's connections_
 
 Tuesday: Since we were unable to make any progress with the speaker, we decided to work more on the seal. Instead of just using the "Seal" button that we had been using up until then, we decided to make a slider in kivy so that we could more easily manipulate the motion of the seal motor. When we tried to make the seal motor move, it would rotate in the right direction, but was extremely jittery, noisy, and barely had net movement in the right direction.
 
