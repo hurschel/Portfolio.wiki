@@ -20,4 +20,6 @@
 
 [Week 10](https://github.com/hurschel/Portfolio/wiki/Week-10-(Oct.-22-to-26))
 
-[Week 11](https://github.com/hurschel/Portfolio/wiki/Week-11-(Oct.-29-to-Nov.-2))
+[Week 11](https://github.com/hurschel/Portfolio/wiki/Week-11-(Oct.-29-to-Nov.-2))\
+
+[Week 12](https://github.com/hurschel/Portfolio/wiki/Week-12-(Nov.-5-to-9))
