@@ -1,0 +1,15 @@
+Monday: No school because of Veterans' Day
+
+Tuesday: On Tuesday, I talked to both Mr. Harlow and Mr. Whetter about the seal motor, because Sunil and I had come to the conclusion that it was broken the previous week. When I spoke to Mr. Harlow, he noticed that the wires were configured incorrectly, so I removed the apparatus that contains both the seal and the piston from the tube. 
+
+[[images/motor_removal.JPG]]
+
+From there, I cut and crimped the wires such that they were in the proper configuration. Upon testing the seal motor again, however, it still didn't work. Mr. Harlow had left to teach in 2nd period by this point, so I asked Mr. Whetter about the problem. When we tried to make the seal motor run, he noticed that he was able to turn the motor in the opposite direction that it was supposed to be moving, and told me that there was something wrong with the motor itself. I wasn't able to take apart the motor that day.
+
+Wednesday: On Wednesday, I spent much of my time working with the other Senior Student Leaders, and couldn't get back to work on my project until about halfway through the period. When I got back, I spent most of my time taking apart the KL17H249 stepper motor that we had been using for the seal, as well as the KL17H247 motor that I planned to replace it with. I wasn't sure how they worked, and ran out of time in that period, so I had no choice but to leave them disassembled at my workstation. I probably should have planned my time more carefully.
+
+[[images/motor_disassembly.JPG]]
+
+Thursday: On Thursday, I got the chance to take an in-depth look at the motors' interiors. Because the KL17H249 had a threaded rod built into the shaft, I took that part and moved it into the KL17H247, and at first, tested that motor without screwing it into the rest of the project. It worked well, and I put all of the parts back into place. I tested both the seal and piston motors, and both worked smoothly and reliably.
+
+Friday: Sunil and I were informed by Mr. Harlow that there were two problems remaining with the project. First, some of the screws for the rods that held the seal in place were too long, and the rods were too loose as a result. Secondly, the wires weren't contained in their plastic tubing in all places, and we ran the risk of their insulation being scraped away by the edge of the hole that they go through. To address the first problem, we went to the machine shop to ask Mr. Shelton what the best way of removing 0.125 in from the screw would be. He asked us to get a hex key that fit the screw, and filed it down using the Burr King outside of the machine shop. To fix the wiring problem, we had to cut the wires and wind them through more of the plastic tubing so that they were protected from the side of the hole. We re-crimped and put the project back together. All that remains now is getting the speaker to work.
