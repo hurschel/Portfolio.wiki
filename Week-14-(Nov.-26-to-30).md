@@ -1,6 +1,6 @@
 Monday: On Monday, our main task was to figure out how to wire our SPI connections properly to our SparkFun MiniGen Signal Generator so that we could transmit a frequency to the speaker. With the help of Mr. Harlow, we went through two different schematics to determine how to do this properly. 
 
-[[images/mib_schematic.JPG]]
+[[images/mib_schematic.jpg]]
 
 [[images/speaker_schematic.JPG]]
 
