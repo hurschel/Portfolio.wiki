@@ -9,7 +9,8 @@ We figured out that two of the wires (previously, we had known of only one) comi
 [[images/color_to_pin.JPG]]
 
 We also opened up the tube and moved the sensor so that the position to which the seal would home was closer to another plate, making the seal tighter against the inside of the tube. We also attempted to start implementing the code for the speaker by importing `speaker.py`, but weren't able to make much progress by the end of the period. Our goal for the next day was to play a sound.
-Tuesday: After checking once more that the wiring for the function generator was set up properly, we continued with our efforts to use `speaker.py` to control the speaker. We ran into the problem that we needed an address and a chip number for the speaker. Since we didn't know how we were supposed to find these values, one thing that we tried was using `spidetect` in Termit on the pi. It showed us that no devices were being detected to be connected to the Pi through SPI. 
+
+Tuesday: After checking once more that the wiring for the function generator was set up properly, we continued with our efforts to use `speaker.py` to control the speaker. We ran into the problem that we needed an address and a chip number for the speaker. Since we didn't know how we were supposed to find these values, one thing that we tried was using `i2cdetect` in Termit on the pi. It showed us that no devices were being detected to be connected to the Pi through SPI. 
 
 [[images/spi_detect.JPG]]
 
