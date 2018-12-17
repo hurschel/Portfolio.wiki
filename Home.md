@@ -29,3 +29,5 @@
 [Week 14](https://github.com/hurschel/Portfolio/wiki/Week-14-(Nov.-26-to-30))
 
 [Week 15: Synopsis](https://github.com/hurschel/Portfolio/wiki/Week-15-(Dec.-3-to-7):-Synopsis)
+
+[Week 16](https://github.com/hurschel/Portfolio/wiki/Week-16-(Dec.-10-to-14))
