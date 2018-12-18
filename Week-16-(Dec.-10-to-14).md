@@ -1,6 +1,13 @@
-Monday: On monday Miles analyzed the logic of the board and he troubleshot. it didnt haoeb gtjdh
-Tuesday:
-Wednesday:
-Thursday:
-Friday:
-we discoveredbn that a possible problem could be the fsync because it majghtb not have been beking hel;d. we planned on ftroputtinmg zand f sync on the 8thb pin swhden  rhw e have timrbver net
+Monday: On Monday, we used the new functions that Miles had reprogrammed the Cyprus with. Before, we were only using `spidev`, but we used his code `Cyprus_Commands_RPi.py` in `dpengineering/RaspberryPiCommon/RpiMIB/Cyprus_Data_Forwarding/`. We didn't actually work on the project that day, and instead chose to try to fix the problems that we were having with PyCharm. Every time we tried to run our code, it gave us the error that it couldn't find the remote interpreter. Unfortunately, we were unable to figure out why it said this by the end of the period. We checked the deployment configuration and quite a few other menus in settings, but couldn't figure out what exactly was going wrong.
+
+Tuesday: On Tuesday, since we weren't making any progress with PyCharm, we instead to work on the speaker, using the new code that Miles supplied us with. Unfortunately, it still didn't work, and we were stumped once again. Since we didn't know what the problem could be, we checked to see whether everything was wired properly and used the logic analyzer to determine if the SPI signal was being sent correctly. Our wiring seemed to be correct and the SPI signal was indeed being sent correctly. In doing this, we were able to narrow down the problem to either the digital potentiometer or the function generator on the breadboarded circuit. We decided to, on Wednesday, try to determine whether it was the digital potentiometer or the function generator that wasn't working properly.
+
+[[images/speaker_board.JPG]]
+
+__The function generator is the red chip and the digital potentiometer is the black one.__
+ 
+Wednesday: We decided that the easiest way to determine which of these components was causing the problem was to cut the digital potentiometer out of the circuit entirely. We moved some wires around so that the signal from the function generator would be sent directly to the amp instead of going through the digital potentiometer first. It worked at first, but after trying to re-integrate the digital potentiometer into the circuit, failing, and again bypassing it, and didn't anymore. We again used the logic analyzer, this time to determine whether the signal being sent to the function generator was correct, and found that it was.
+
+Thursday: We presented to juniors.
+
+Friday: For the first part of the day, we worked on clearing out iron filings from Leo's project. After that, Miles helped us use the logic analyzer to test out some ports on the multi-interface board. Eventually, Mr. Harlow told us that the problem most likely lay in the fact that we didn't have a chip select. We decided to start the next week off by working on that.
