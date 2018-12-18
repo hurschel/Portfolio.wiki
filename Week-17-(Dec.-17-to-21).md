@@ -8,7 +8,7 @@ We tried using the same code that we had been using, since we were told that we 
 [[images/breadboard_logic_analyzer.JPEG]]
 _The logic analyzer wired to the function generator_
 
-We determined that although the input to the function generator was correct, it wasn't outputting any values.
+We determined that although the input to the function generator was correct, it wasn't outputting any of the values that we told it to.
 
 Tuesday:
 
