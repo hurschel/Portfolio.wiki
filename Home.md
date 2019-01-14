@@ -31,3 +31,5 @@
 [Week 15: Synopsis](https://github.com/hurschel/Portfolio/wiki/Week-15-(Dec.-3-to-7):-Synopsis)
 
 [Week 16](https://github.com/hurschel/Portfolio/wiki/Week-16-(Dec.-10-to-14))
+
+[Week 17](https://github.com/hurschel/Portfolio/wiki/Week-17-(Dec.-17-to-21))
