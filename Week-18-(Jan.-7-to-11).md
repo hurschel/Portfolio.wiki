@@ -8,7 +8,7 @@ Tuesday: Using the logic analyzer, which we connected to SCL and SDA, Sunil and 
 
 [[images/logic_analyzer_potentiometer.jpg]]
 
-[[images/arduino_waveform]]
+[[images/arduino_waveform.jpg]]
 
 Wednesday:
 
