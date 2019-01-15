@@ -2,9 +2,13 @@ Monday: Because Sunil and I wanted to see what waveforms should be produced when
 
 [[images/arduino_mega.jpg]]
 
-Because there were many files that were in different locations on our surface than they were on 
+Because there were many files on our surface with different locations than they had on the computer on which the Kundt's Tube files were stored previously, Sunil and I, with Ken's help, had to do some troubleshooting to determine how to properly refer to each one in the code. This work carried over into the next day.
 
-Tuesday:
+Tuesday: Using the logic analyzer, which we connected to SCL and SDA, Sunil and I observed the waveforms for each one. We saw a pulse on the SCL line prior to every bit's transfer through SDA, which displayed a value between 0 and 63. We plan to compare these waves to the ones that we see when we run the code through the RPi to check whether or not it is working properly.
+
+[[images/logic_analyzer_potentiometer.jpg]]
+
+[[images/arduino_waveform]]
 
 Wednesday:
 
