@@ -10,7 +10,7 @@ Tuesday: Using the logic analyzer, which we connected to SCL and SDA, Sunil and 
 
 [[images/arduino_waveform.jpg]]
 
-Wednesday:
+Wednesday: We went back to using the Raspberry Pi. After running a program intended to make the speaker alternate between being muted and playing at max volume, like we did with the Arduino Mega, we noticed that no signals were being sent through SCL or SDA.
 
 Thursday: Absent
 
