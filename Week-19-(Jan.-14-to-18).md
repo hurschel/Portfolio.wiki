@@ -1,9 +1,9 @@
-Monday:
+Monday: On Monday, Sunil and I used the logic analyzer on the pins of the MIB's I2C port as well as the pins coming out of the Cypress. We noticed that although the Cyprus was sending a signal, no signal was being receieved by the digital potentiometer. We thought that we might be able to fix the problem by moving the first connection to the I2C output of the MIB, but still, no signal was receieved. Miles was helping us, and he thought that the problem might have been a bad connection to the MIB, but one of the mentors told us to try another port. The other port worked, but the speaker still isn't completely silent when we send the value that should mute it. 
 
-Tuesday:
+Tuesday: After getting both the audio and the motor controls working independently, we decided to try to integrate them and use the UI that we'd designed. When we try to run it, however, we get the error, "SPI communication error; Check SPI configuration and cables." For the remainder of the day, we checked our `main.py` to determine whether it was the same as the old version. Since we are now controlling audio from a different file, we thought that there might have been some issue with that (like with our imports).
 
-Wednesday:
+Wednesday: We talked to Blake, and he told us that he thought that the problem might have arisen from organization problems on our pi. We tried to troubleshoot using the troubleshooting code in `/home/pi/pyHardwareUnitTesting/MotorTest`. When we ran it, we got the same problem that we'd been getting with our `main.py`. We tried to make another file with just the bare minimum amount of code required to make a new stepper object, but still got the error. We concluded that the problem was most likely not with our code, and decided to check other things in upcoming days.
 
-Thursday:
+Thursday: Since we thought that the problem wasn't related to our code, we decided to check our hardware. We couldn't find any connections that were set up incorrectly, but we disconnected and reconnected most of the wires on the pi/slush/MIB just to confirm. Mr. Harlow told us that he thought that we might have been using an extra chipselect. We found references to several chipselects within the code, but we didn't know what to change. We thought that since it worked before, though, it was probably a different problem. 
 
-Friday:
+Friday: We checked our files to see which files were being imported, and noticed that the issue was coming from somewhere in `Motor.py`. We added print statements to troubleshoot, and noticed that the order in which the code was executed was as we expected. We read something more in the code that suggested to us that the problem was with our chipselects.
