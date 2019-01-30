@@ -1,0 +1,13 @@
+Monday: On Monday, we spent most of our time trying to solve the problem that gave us the `communication issues; check spi configuration and cables` error. Since Blake suggested the possibility that our problem came from the fact that our files were poorly organized, we asked Paul for a new image, and he told us that he'd have it ready for us by the end of the day or at the beginning of the next day. While we waited, we looked through our code more, just in case we could find a problem that we had happened to overlook. We uploaded our code to github, and planned to test our code on the fresh image the next day.
+
+Tuesday: At the start of the day, Paul gave us our image. We found a monitor to hook up to the pi (since neither SSH nor VNC was configured) and after cloning our code from github, ran it. We encountered the same problem that we had before, and were able to determine that our problems didn't come from poor organization. However, it was refreshing to have organized files, and we decided to continue working on the new image. 
+
+Wednesday: When we asked Mr. Harlow for help, he explained to us that the problem might be that slushengine, in its default configuration, takes up all of the chipselects. He said that this might be causing problems with the chipselects for our motors. We used the logic analyzer to confirm that this was a problem.
+
+[[images/cs_logic.jpg]]
+
+In order to change this, we changed `spi.openSPI(0)` to `spi.openSPI(1)`, which should ensure that the chipselects are both pulled low at the right time. This did not fix the problem.
+
+Thursday: On Thursday, Mr. Harlow told us at the very beginning of the period that he had replaced our RPi MIB with another one, and that with the new board, he was able to successfully run the program. However, it didn't prevent us from getting the same error that we had been getting. We don't know what made that error come up, but Mr. Harlow said that he would change something with the hardware at some point.
+
+Friday: After getting the program up and running, all we had to do on Friday was troubleshoot some small issues that didn't take a lot of work to fix. Kivy lagged a lot, and we determined that it was because we were running into runtime errors. We tried to change the `step` value of the piston slider to make its motion more fluid (less laggy), and doing so may have helped a little bit, but didn't solve the problem entirely. We also decided that we would have to move the seal sensor so that it would seal more effectively against the side of the tube in its homed position. 
