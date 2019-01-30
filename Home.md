@@ -35,3 +35,5 @@
 [Week 17](https://github.com/hurschel/Portfolio/wiki/Week-17-(Dec.-17-to-21))
 
 [Week 18](https://github.com/hurschel/Portfolio/wiki/Week-18-(Jan.-7-to-11))
+
+[Week 19](https://github.com/hurschel/Portfolio/wiki/Week-19-(Jan.-14-to-18))
