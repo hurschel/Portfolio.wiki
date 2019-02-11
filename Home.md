@@ -41,3 +41,5 @@
 [Week 20](https://github.com/hurschel/Portfolio/wiki/Week-20-(Jan.-21-to-25))
 
 [Week 21](https://github.com/hurschel/Portfolio/wiki/Week-21-(Jan.-28-to-Feb.-1))
+
+[Week 22](https://github.com/hurschel/Portfolio/wiki/Week-22-(Feb.-4-to-8))
