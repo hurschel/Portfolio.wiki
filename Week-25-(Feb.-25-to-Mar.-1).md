@@ -1,0 +1,5 @@
+Monday: We decided that since almost everything else was done by Monday, we should try to clean up the wiring underneath our project. This involved shortening the wires for our motors and their respective sensors. For one motor, the sensor cable was the appropriate length and the motor wires were too long, and for the other, the sensor cable was too long and the motor wires were the appropriate length. For the sensor wires, so that we didn't have to bother plugging the wires into the white connector, we cut the wire in two places and double crimped so that it would be shorter. For the motor wires, we cut them in one place and crimped at the end, since we didn't need any special connector to plug them into the board. We then attached stick-pads to the frame of the project, and used zip-ties to hold all of our cables in place through them. 
+
+Tuesday: We added and removed some songs from our repertoire. We added a couple of songs that weren't super popular but made cool patterns with the balls in the tube, and removed a few that were popular, but didn't really showcase the Kundt's Tube's functionality.
+ 
+Wednesday:
